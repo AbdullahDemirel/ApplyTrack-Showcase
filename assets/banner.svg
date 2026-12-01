@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400" viewBox="0 0 1600 400" role="img" aria-labelledby="title description">
+<title id="title">ApplyTrack</title><desc id="description">Job and internship application tracker</desc>
+<rect width="1600" height="400" fill="#103c34"/>
+<path d="M1120 0v400M1280 0v400M1440 0v400M1040 100h560M1040 200h560M1040 300h560" stroke="#8bb3a1" opacity=".1"/>
+<rect x="80" y="76" width="52" height="5" rx="2.5" fill="#b5dcad"/>
+<text x="80" y="182" font-family="Segoe UI,Arial,sans-serif" font-size="78" font-weight="700" fill="#f6f8f4">ApplyTrack<tspan fill="#b5dcad">.</tspan></text>
+<text x="84" y="243" font-family="Segoe UI,Arial,sans-serif" font-size="29" fill="#d3e2d9">Job &amp; internship application tracker</text>
+<text x="84" y="327" font-family="Segoe UI,Arial,sans-serif" font-size="19" letter-spacing="1" fill="#a9c3b6">JAVA / SPRING BOOT / NEXT.JS / POSTGRESQL</text>
+<g transform="translate(1180 109)" fill="none" stroke="#b5dcad" stroke-width="3"><rect width="224" height="180" rx="18" opacity=".6"/><path d="M30 49h164M30 91h164M30 133h164" opacity=".3"/><path d="m34 38 7 7 12-15m-19 50 7 7 12-15m-19 50 7 7 12-15"/><path d="M75 38h100M75 80h78M75 122h91"/></g>
+</svg>
